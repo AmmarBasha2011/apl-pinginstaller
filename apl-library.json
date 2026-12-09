@@ -1,20 +1,20 @@
 {
-  "name": "pinginstaller",
-  "package": "pinginstaller",
-  "version": "1.0.0",
-  "title": "مكتبة pinginstaller — مكتبة pinginstaller للغة APL للغة APL",
-  "description": "مكتبة pinginstaller للغة APL. كلمات عربية للغة APL تلف حزمة pinginstaller.",
-  "entry": "pinginstaller_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pinginstaller"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pinginstaller"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pinginstaller"
+ "name": "pinginstaller",
+ "package": "pinginstaller",
+ "version": "1.0.0",
+ "title": "مكتبة pinginstaller للغة APL",
+ "description": "مكتبة pinginstaller للغة APL. كلمات عربية للغة APL تلف حزمة pinginstaller.",
+ "entry": "pinginstaller_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pinginstaller"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pinginstaller"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pinginstaller"
 }
