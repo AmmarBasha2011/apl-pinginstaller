@@ -3,7 +3,7 @@
  "package": "pinginstaller",
  "version": "1.0.0",
  "title": "مكتبة pinginstaller للغة APL",
- "description": "مكتبة pinginstaller للغة APL. كلمات عربية للغة APL تلف حزمة pinginstaller.",
+ "description": "تثبيت أدوات منظومة PING وتحديثها بأسماء عربية: التحميل والتحديث والتنقية.",
  "entry": "pinginstaller_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
